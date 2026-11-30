@@ -1,6 +1,6 @@
 {
   "name": "casandra-audio-player-for-elementor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A WordPress plugin to create audio player, music player, podcast player, and radio with an all-in-one Elementor widget",
   "scripts": {
     "pack:d": "webpack --mode development --watch",
