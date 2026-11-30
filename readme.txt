@@ -3,7 +3,7 @@ Contributors: casandradev
 Tags: music player, radio, audio player, podcast player, elementor
 Requires at least: 6.8
 Tested up to: 7.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires PHP: 7.4
 Requires Plugins: elementor
 License: GPLv2 or later
@@ -99,6 +99,9 @@ To rebuild the assets:
 
 == Changelog ==
 
+= 1.0.1 =
+* Fix: Display of the cover image.
+
 = 1.0.0 =
 * Initial release
-g
+

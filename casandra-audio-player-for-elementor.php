@@ -4,7 +4,7 @@
  * Plugin Name: Casandra Audio Player for Elementor – Music Player, Radio & Podcast Player
  * Requires Plugins: elementor
  * Description: A WordPress plugin to create audio player, music player, podcast player, and radio with an all-in-one Elementor widget
- * Version: 1.0.0
+ * Version: 1.0.1
  * License: GPLv2 or later
  * Requires at least: 6.8
  * Requires PHP: 7.4
@@ -44,13 +44,13 @@ function apfeCheckRequirements(): bool
         );
     
     $apfeProActive =
-        did_action('casandra-audio-player-for-elementor-pro/active') ||
+        did_action('casandra-audio-player-pro-for-elementor/active') ||
         array_reduce(
             get_option( 'active_plugins'),
             function ($carry, $pluginPath) {
                 return $carry ||
-                    strpos($pluginPath, '/casandra-audio-player-for-elementor-pro.php') !== false ||
-                    strpos($pluginPath, DIRECTORY_SEPARATOR . 'casandra-audio-player-for-elementor-pro.php') !== false;
+                    strpos($pluginPath, '/casandra-audio-player-pro-for-elementor.php') !== false ||
+                    strpos($pluginPath, DIRECTORY_SEPARATOR . 'casandra-audio-player-pro-for-elementor.php') !== false;
             },
         );
     if (!$phpRequirement) {
@@ -78,7 +78,7 @@ function apfeCheckRequirements(): bool
     if ($apfeProActive) {
         apfeAdminNotice(
             __(
-                'Casandra Audio Player for Elementor - Pro is activated. Disable the free version and enjoy the pro plugin.',
+                'Casandra Audio Player Pro for Elementor is activated. Disable the free version and enjoy the pro plugin.',
                 'casandra-audio-player-for-elementor'
             ),
             'warning is-dismissible'

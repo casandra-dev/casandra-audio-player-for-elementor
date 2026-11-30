@@ -4847,7 +4847,7 @@ class ApfeWidget extends Widget_Base
                         echo '<div class="apfe-track-meta">';
                         if ($add_cover_image) {
                             echo '<div class="apfe-track-cover">';
-                            echo esc_html($image);
+                            echo wp_kses_post($image);
                             echo '</div>';
                         }
                         if ($show_description && $content !='') {
