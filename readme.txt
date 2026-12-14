@@ -1,8 +1,8 @@
-=== Casandra Audio Player for Elementor – Music Player, Radio & Podcast Player ===
+﻿=== Casandra Audio Player for Elementor â€“ Music Player, Radio & Podcast Player ===
 Contributors: casandradev
 Tags: music player, radio, audio player, podcast player, elementor
 Requires at least: 6.8
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.0.1
 Requires PHP: 7.4
 Requires Plugins: elementor
@@ -13,7 +13,7 @@ An all-in-one Elementor widget to easily create a highly customizable audio play
 
 == Description ==
 
-Casandra Audio Player for Elementor is an all-in-one widget for building custom audio layouts with ease. With over 150 visual controllers, this plugin gives you freedom to build a WordPress radio station, music player, radio, or podcast player without touching a line of code. Every element is fully modular—reorder, toggle visibility, or fine-tune details to suit your needs. Plus, with deep styling and color options, you can match your player to any WordPress theme.
+Casandra Audio Player for Elementor is an all-in-one widget for building custom audio layouts with ease. With over 150 visual controllers, this plugin gives you freedom to build a WordPress radio station, music player, radio, or podcast player without touching a line of code. Every element is fully modularâ€”reorder, toggle visibility, or fine-tune details to suit your needs. Plus, with deep styling and color options, you can match your player to any WordPress theme.
 
 = Music Player and Radio DEMO & EXAMPLE =
 
@@ -21,7 +21,7 @@ Effortlessly design any player you can imagine. Check out these examples: [Demo]
 
 = Easy to Create Different Audio Players =
 
-Unleash your creativity with a fully visual editor. Effortlessly toggle the sidebar or playlist, and customize colors, backgrounds, and properties directly within Elementor to bring your unique, desired UI vision to life. Every detail is under your control—you can even reposition elements, like moving the time slider to the top of the player.
+Unleash your creativity with a fully visual editor. Effortlessly toggle the sidebar or playlist, and customize colors, backgrounds, and properties directly within Elementor to bring your unique, desired UI vision to life. Every detail is under your controlâ€”you can even reposition elements, like moving the time slider to the top of the player.
 
 = Advanced Music Player or Radio Station for Elementor =
 
@@ -29,19 +29,19 @@ Add your audio tracks in the WordPress admin, then drag and drop the music playe
 
 = Music Player for Elementor =
 
-Simply select your tracks and fine-tune the colors—your custom WordPress music player is ready to go. Enhance your player by setting cover images for the sidebar, top bar, or as a dynamic playlist background. Listeners can easily switch tracks, enable loop mode, and take full control of their audio experience.
+Simply select your tracks and fine-tune the colorsâ€”your custom WordPress music player is ready to go. Enhance your player by setting cover images for the sidebar, top bar, or as a dynamic playlist background. Listeners can easily switch tracks, enable loop mode, and take full control of their audio experience.
 
 = WordPress Radio for Elementor =
 
-Need a WordPress radio station? It’s simple. Just disable manual playback controls, set your start time, and select a base time zone. Your radio will remain synchronized, playing tracks automatically according to your schedule. You have flexibility to change colors, toggle the playlist, or show/hide the sidebar—ensuring every functional detail matches your design perfectly.
+Need a WordPress radio station? Itâ€™s simple. Just disable manual playback controls, set your start time, and select a base time zone. Your radio will remain synchronized, playing tracks automatically according to your schedule. You have flexibility to change colors, toggle the playlist, or show/hide the sidebarâ€”ensuring every functional detail matches your design perfectly.
 
 = Podcast Player for Elementor =
 
-Running a podcast? Give your audience an audio experience. Simply select your episodes, choose your style, and you’re ready to go. You have full control: hide the playlist and sidebar for a minimal look, or insert custom content like advertisements to monetize your show. The result is a beautiful podcast player that fits your brand.
+Running a podcast? Give your audience an audio experience. Simply select your episodes, choose your style, and youâ€™re ready to go. You have full control: hide the playlist and sidebar for a minimal look, or insert custom content like advertisements to monetize your show. The result is a beautiful podcast player that fits your brand.
 
 = Minimal Audio Player for WordPress =
 
-Create a minimal WordPress audio player with ease. Simply toggle off the sidebar, top bar, and playlist, or streamline the interface by minimizing controls and the duration bar. Every element is fully customizable, allowing you to style and color the player to blend seamlessly with your website’s theme.
+Create a minimal WordPress audio player with ease. Simply toggle off the sidebar, top bar, and playlist, or streamline the interface by minimizing controls and the duration bar. Every element is fully customizable, allowing you to style and color the player to blend seamlessly with your websiteâ€™s theme.
 
 = Requirements =
 
@@ -53,7 +53,7 @@ Casandra Audio Player for Elementor is an independent plugin and is not affiliat
 
 == Installation ==
 
-1. Install and activate *Casandra Audio Player for Elementor – Music Player, Radio & Podcast Player* [WordPress Documentation](https://codex.wordpress.org/Managing_Plugins#Installing_Plugins)
+1. Install and activate *Casandra Audio Player for Elementor â€“ Music Player, Radio & Podcast Player* [WordPress Documentation](https://codex.wordpress.org/Managing_Plugins#Installing_Plugins)
 2. Add new tracks in WordPress dashboard -> Tracks
 3. Create a new page or edit a page with Elementor.
 4. Search for the "Audio Player" widget and drag it onto the page.
